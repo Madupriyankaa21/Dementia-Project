@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="riverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#14b8a6" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <!-- Background circle with gentle teal glow -->
+  <circle cx="100" cy="100" r="90" fill="url(#riverGrad)" />
+  <circle cx="100" cy="100" r="82" stroke="#ffffff" stroke-width="4" stroke-opacity="0.3" fill="none" />
+  
+  <!-- Stylized Lotus / Brain / Brahmaputra River Wave Motif -->
+  <!-- Central Lotus Petal / Brain Hemisphere -->
+  <path d="M100 45 C75 75 75 115 100 145 C125 115 125 75 100 45 Z" fill="#ffffff" opacity="0.95"/>
+  <!-- Left Petal / Synapse -->
+  <path d="M92 65 C60 80 50 115 78 138 C88 120 90 95 92 65 Z" fill="url(#goldGrad)" opacity="0.9"/>
+  <!-- Right Petal / Synapse -->
+  <path d="M108 65 C140 80 150 115 122 138 C112 120 110 95 108 65 Z" fill="url(#goldGrad)" opacity="0.9"/>
+  <!-- Base Lotus / Wave Ripple -->
+  <path d="M60 142 Q100 165 140 142 Q100 152 60 142 Z" fill="#ffffff" />
+  <!-- Jaapi Sun Star Center -->
+  <circle cx="100" cy="98" r="7" fill="#d97706" />
+</svg>

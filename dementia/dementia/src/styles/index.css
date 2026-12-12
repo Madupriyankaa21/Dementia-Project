@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #0d9488;
+    --primary-hover: #0f766e;
+    --primary-light: #f0fdfa;
+    --accent: #d97706;
+    --bg-warm: #FAF9F5;
+    --card-bg: #FFFFFF;
+    --card-border: #E2E8F0;
+    --text-primary: #1E293B;
+    --text-secondary: #475569;
+    --focus-ring: #0d9488;
+  }
+
+  /* High Contrast Accessibility Mode */
+  .high-contrast {
+    --primary: #000000;
+    --primary-hover: #1e293b;
+    --primary-light: #ffffff;
+    --accent: #78350f;
+    --bg-warm: #ffffff;
+    --card-bg: #ffffff;
+    --card-border: #000000;
+    --text-primary: #000000;
+    --text-secondary: #111827;
+    --focus-ring: #000000;
+  }
+
+  body {
+    background-color: var(--bg-warm);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Text Size Scaling across the application */
+  .text-normal {
+    font-size: 16px;
+  }
+
+  .text-large {
+    font-size: 19px;
+  }
+
+  .text-xlarge {
+    font-size: 22px;
+  }
+
+  /* Visible accessible focus for keyboard users */
+  *:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+/* Card 3D Flip Effects for Picture Matching */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Elderly-friendly large touch targets */
+.touch-target-elderly {
+  min-height: 56px;
+  min-width: 56px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Gentle pulse for guided attention without anxiety */
+@keyframes gentleGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(13, 148, 136, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(13, 148, 136, 0.45);
+  }
+}
+
+.animate-gentle-glow {
+  animation: gentleGlow 3s ease-in-out infinite;
+}
+
+/* Reduced motion media query */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
